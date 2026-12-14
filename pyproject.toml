@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "basis-invariant-compositional-ridge"
+version = "0.1.0"
+description = "Auditable logcontrast ridge regression, coordinate invariance, and zero-handling sensitivity"
+requires-python = ">=3.11"
+dependencies = ["numpy==2.2.6"]
+license = "MIT"
+
+[project.scripts]
+composition-ridge-demo = "comporidge.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
